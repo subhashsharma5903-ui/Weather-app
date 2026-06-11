@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Weather App",
+  "description": "A beautiful, real-time weather application with hourly/day forecasts and custom Gemini-guided weather insights and outdoor activity recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
